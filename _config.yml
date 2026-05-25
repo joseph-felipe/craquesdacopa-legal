@@ -1,0 +1,10 @@
+title: Craques da Copa — Legal
+description: Política de Privacidade e Termos de Uso do app Craques da Copa
+theme: jekyll-theme-cayman
+permalink: /:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+include:
+  - privacy.md
+  - terms.md
