@@ -60,13 +60,14 @@ política, escreva para **databloom.labs@gmail.com**.
 - **Operação do app:** mostrar seu álbum, seus bolões, suas trocas
 - **Conexões sociais:** localizar amigos, propor trocas com pessoas
   próximas (se você optar)
-- **Anúncios:** mostramos anúncios via Google AdMob; você pode permitir
-  ou negar rastreamento via prompt do iOS (App Tracking Transparency)
+- **Anúncios:** mostramos anúncios **não-personalizados** via Google AdMob.
+  Não usamos o identificador de publicidade (IDFA) nem rastreamento entre
+  apps — por isso o app não exibe o prompt de App Tracking Transparency (ATT)
 - **Comunicações operacionais:** notificações push sobre propostas,
   partidas começando, etc — você controla nas configurações do device
 
-Não vendemos seus dados pra terceiros nem usamos pra publicidade
-direcionada além do que o AdMob (Google) faz no padrão da indústria.
+Não vendemos seus dados pra terceiros nem fazemos publicidade direcionada:
+os anúncios do AdMob (Google) são não-personalizados.
 
 ## 4. Compartilhamento
 
