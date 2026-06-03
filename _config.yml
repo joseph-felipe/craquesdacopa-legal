@@ -8,3 +8,4 @@ kramdown:
 include:
   - privacy.md
   - terms.md
+  - support.md
